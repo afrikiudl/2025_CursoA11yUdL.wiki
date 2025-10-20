@@ -1,1 +1,127 @@
-Welcome to the 2025_CursoA11yUdL wiki!
+WCAG 3.1.1 – Idioma de la página
+
+Nivel: A
+Versión: 2.2
+Principio: Comprensible
+Pauta: 3.1 Legible
+Categoría: Contenido
+Subcategoría: Texto
+Usuarios afectados:
+
+Personas con discapacidad visual total
+
+Usuarios de lector de pantalla
+
+Otros usuarios con necesidades lingüísticas
+
+📘 Descripción resumida
+
+El idioma predeterminado de cada página web debe poder determinarse mediante software.
+
+🎯 Objetivo
+
+Permitir que los agentes de usuario (como lectores de pantalla o traductores automáticos) presenten correctamente el texto y el contenido lingüístico.
+
+💡 Importancia
+
+Cumplir este criterio garantiza que las personas que utilizan lectores de pantalla comprendan correctamente el contenido leído por la herramienta.
+Además, mejora la coherencia lingüística para sistemas de traducción, síntesis de voz y búsqueda.
+
+🔗 Referencias WCAG y técnicas relacionadas
+
+H57: Uso del atributo lang en el elemento HTML
+
+Recursos de apoyo
+
+🎥 Video explicativo del criterio 3.1.1 (YouTube)
+
+🧪 Evaluación del criterio
+
+Tipo de comprobación: Manual
+
+Procedimiento de comprobación
+
+Usar la herramienta de inspección de código del navegador.
+
+Verificar que existe el atributo lang y/o xml:lang en el elemento <html>.
+
+Comprobar que el código de idioma sigue la sintaxis correcta (por ejemplo: es, en-GB).
+
+Herramientas útiles
+
+Bookmarklet: 📘 Consultar idioma de la página
+
+✅ Ejemplo accesible
+
+Descripción:
+El idioma se identifica correctamente como inglés de Reino Unido (en-GB).
+
+Código:
+
+<html lang="en-GB">
+  ...
+</html>
+
+
+Ejemplo real:
+
+URL: Página web de SONY (China)
+
+🎬 Video de ejemplo accesible
+
+❌ Ejemplo no accesible
+
+Descripción:
+El idioma no se identifica de forma adecuada; se usa en cuando debería ser zh (chino).
+
+Código:
+
+<html lang="en">
+  ...
+</html>
+
+
+Ejemplo real:
+
+URL: Página web de SONY (Reino Unido)
+
+🎬 Video de ejemplo no accesible
+
+🛠 Implementación correcta
+
+Identificar el idioma principal de la página y configurarlo en el atributo lang del elemento <html>.
+
+Código correcto:
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <title>Documento en español</title>
+  </head>
+  <body>
+    … documento escrito en español …
+  </body>
+</html>
+
+Errores comunes
+
+Falta de atributo lang en el elemento <html>.
+
+Código de idioma incorrecto o no estándar.
+
+No actualizar el idioma tras traducir el contenido.
+
+🔁 Criterios relacionados
+
+3.1.2 Idioma de las partes
+
+4.1.1 Procesamiento
+
+🧾 Metadatos de la ficha
+
+Autor: A (Universitat de Lleida)
+Versión de la ficha: 1.0
+Idioma de la ficha: es
+Última actualización: 2025-10-20
+Etiquetas: idioma, lector de pantalla, HTML, accesibilidad
