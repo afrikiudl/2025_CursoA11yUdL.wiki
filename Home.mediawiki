@@ -2,7 +2,7 @@ WCAG 3.1.1 – Idioma de la página
 
 Nivel: A
 Versión: 2.2
-Principio: Comprensible
+Principio: [Comprensible]
 Pauta: 3.1 Legible
 Categoría: Contenido
 Subcategoría: Texto
